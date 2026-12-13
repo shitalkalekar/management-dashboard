@@ -2,7 +2,7 @@
 
 A small admin dashboard I built for the Devlent Technologies frontend assessment. It handles users, products and orders entirely in the browser using dummy data. Changes are saved to localStorage, so they are still there after a refresh. There is no backend.
 
-Live demo: <your-vercel-link>
+Live demo: https://management-dashboard-kappa.vercel.app
 Repository: https://github.com/shitalkalekar/management-dashboard
 
 ## What it does
