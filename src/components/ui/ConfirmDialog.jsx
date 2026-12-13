@@ -5,6 +5,7 @@ export default function ConfirmDialog({
   open,
   title,
   message,
+  confirmLabel = "Delete",
   onConfirm,
   onCancel,
 }) {
@@ -16,7 +17,7 @@ export default function ConfirmDialog({
           Cancel
         </Button>
         <Button variant="danger" onClick={onConfirm}>
-          Delete
+          {confirmLabel}
         </Button>
       </div>
     </Modal>
